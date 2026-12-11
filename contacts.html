@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — Колиба шашликів</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-name">Колиба шашликів</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-container">
+    <header class="page-header">
+      <span class="section-tag" data-i18n="contacts_tag">Зв'язок</span>
+      <h1 data-i18n="contacts_heading">Контакти та графік роботи</h1>
+    </header>
+
+    <div class="contacts-layout">
+      <div class="contacts-info">
+        <div class="contact-block">
+          <h3 data-i18n="lbl_address">Адреса</h3>
+          <p>вул. Східна, 8, Самбір, Львівська область, Україна, 81400</p>
+        </div>
+        <div class="contact-block">
+          <h3 data-i18n="lbl_phone">Телефон</h3>
+          <p><a href="tel:+380972069206">+380 97 206 9206</a></p>
+        </div>
+        <div class="contact-block">
+          <h3 data-i18n="lbl_hours_schedule">Графік роботи</h3>
+          <table class="hours-table">
+            <tr><td data-i18n="day_fri">П'ятниця</td><td>10:00 – 22:00</td></tr>
+            <tr><td data-i18n="day_sat">Субота</td><td>10:00 – 22:00</td></tr>
+            <tr><td data-i18n="day_sun">Неділя</td><td>10:00 – 22:00</td></tr>
+            <tr><td data-i18n="day_mon">Понеділок</td><td>10:00 – 22:00</td></tr>
+            <tr><td data-i18n="day_tue">Вівторок</td><td>10:00 – 22:00</td></tr>
+            <tr><td data-i18n="day_wed">Середа</td><td>10:00 – 22:00</td></tr>
+            <tr><td data-i18n="day_thu">Четвер</td><td>10:00 – 22:00</td></tr>
+          </table>
+        </div>
+        <div class="contact-block">
+          <a href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%BE%D0%BB%D0%B8%D0%B1%D0%B0%20%D1%88%D0%B0%D1%88%D0%BB%D0%B8%D0%BA%D1%96%D0%B2&query_place_id=ChIJSxxnQAulO0cRBC-fEVu-dTw" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_route">Прокласти маршрут у Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Колиба шашликів. вул. Східна, 8, Самбір, Львівська область, Україна, 81400</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
