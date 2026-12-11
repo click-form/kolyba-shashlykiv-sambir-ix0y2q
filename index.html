@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Колиба шашликів — Ресторан у Самборі</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-name">Колиба шашликів</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-category" data-i18n="hero_cat">Ресторан у Самборі</span>
+          <h1 class="hero-title" data-i18n="hero_title">Колиба шашликів</h1>
+          <p class="hero-lead" data-i18n="hero_lead">Ресторанний комплекс із відкритим простором, де готують м'ясні страви на вогні.</p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+            <a href="contacts.html" class="btn btn-outline" data-i18n="btn_visit">Планувати візит</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="images/photo-01.jpg" alt="Колиба шашликів Самбір" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-overview">
+      <div class="container">
+        <div class="overview-header">
+          <span class="section-tag" data-i18n="tag_overview">Формат закладу</span>
+          <h2 data-i18n="overview_title">Основні відомості про роботу</h2>
+        </div>
+        <div class="overview-grid">
+          <div class="overview-card">
+            <span class="overview-label" data-i18n="lbl_category">Категорія</span>
+            <strong data-i18n="val_category">Ресторан / Кафе</strong>
+          </div>
+          <div class="overview-card">
+            <span class="overview-label" data-i18n="lbl_rating">Рейтинг Google Maps</span>
+            <strong>4.4 / 5 (156 відгуків)</strong>
+          </div>
+          <div class="overview-card">
+            <span class="overview-label" data-i18n="lbl_hours">Графік роботи</span>
+            <span data-i18n="val_hours">Щодня з 10:00 до 22:00</span>
+          </div>
+          <div class="overview-card">
+            <span class="overview-label" data-i18n="lbl_service">Формати обслуговування</span>
+            <span data-i18n="val_service">У закладі та їжа із собою</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-cta-banner">
+      <div class="container cta-banner-inner">
+        <h2 data-i18n="cta_banner_title">Демонстраційне бронювання</h2>
+        <p data-i18n="cta_banner_text">Заплануйте свій візит або замовте організацію виїзного банкета за контактним номером.</p>
+        <a href="contacts.html" class="btn btn-primary" data-i18n="btn_contact_us">Зв'язатися з нами</a>
+      </div>
+    </section>
+  <section class="reserve-call"><a class="reserve-submit" href="booking.html"><span data-booking-i18n="1">Забронювати столик</span></a></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Колиба шашликів. вул. Східна, 8, Самбір, Львівська область, Україна, 81400</p>
+      <p>Телефон: <a href="tel:+380972069206">+380 97 206 9206</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
