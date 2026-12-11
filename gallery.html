@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Колиба шашликів</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-name">Колиба шашликів</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-container">
+    <header class="page-header">
+      <span class="section-tag" data-i18n="gallery_tag">Фотозйомка</span>
+      <h1 data-i18n="gallery_heading">Галерея закладу</h1>
+    </header>
+
+    <div class="gallery-grid">
+      <figure class="gallery-card">
+        <img src="images/photo-02.jpg" alt="Колиба шашликів фото 1" loading="lazy">
+        <figcaption data-i18n="gal_cap_1">Тераса та територія закладу</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="images/photo-03.jpg" alt="Колиба шашликів фото 2" loading="lazy">
+        <figcaption data-i18n="gal_cap_2">Інтер'єр та атмосфера</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="images/photo-04.jpg" alt="Колиба шашликів фото 3" loading="lazy">
+        <figcaption data-i18n="gal_cap_3">Подача страв</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Колиба шашликів. вул. Східна, 8, Самбір, Львівська область, Україна, 81400</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
